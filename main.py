@@ -97,4 +97,4 @@ def on_batch(state, batch):
     return orders
 
 makefun_bars.run(on_batch)
-# v2: final after draft review against the brief.
+# v3: final after draft review against the brief.
